@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embilipitiya Eco Village - Authentic Nature Experience</title>
+
+    <!-- Meta Description -->
+    <meta name="description"
+        content="Experience authentic village life in Embilipitiya, Sri Lanka. Immerse yourself in nature, traditional cooking, and eco-cabanas at our warm, rustic retreat.">
+
+    <!-- Tailwind CSS (via CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'eco-green': '#2d4a22',
+                        'earth-brown': '#5d4037',
+                        'sunset-orange': '#d87d4a',
+                        'off-white': '#fdfaf6',
+                        'dark-overlay': 'rgba(0, 0, 0, 0.6)',
+                        'whatsapp-green': '#25D366',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #5d4037;
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3e2b24;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800 bg-off-white overflow-x-hidden">
+
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent text-white py-6 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="font-heading font-bold text-2xl tracking-wide flex items-center gap-2 group">
+                <i class="fas fa-leaf text-sunset-orange group-hover:rotate-12 transition-transform duration-300"></i>
+                <span class="drop-shadow-md">Embilipitiya <span class="text-sunset-orange">Eco Village</span></span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#home" class="hover:text-sunset-orange transition-colors font-medium drop-shadow-sm">Home</a>
+                <a href="#experiences"
+                    class="hover:text-sunset-orange transition-colors font-medium drop-shadow-sm">Experiences</a>
+                <a href="#cabana"
+                    class="hover:text-sunset-orange transition-colors font-medium drop-shadow-sm">Cabana</a>
+                <a href="#gallery"
+                    class="hover:text-sunset-orange transition-colors font-medium drop-shadow-sm">Gallery</a>
+                <a href="#contact"
+                    class="hover:text-sunset-orange transition-colors font-medium drop-shadow-sm">Contact</a>
+                <a href="#contact"
+                    class="bg-sunset-orange hover:bg-orange-600 text-white px-6 py-2 rounded-full font-medium transition-all transform hover:scale-105 shadow-lg border border-transparent hover:border-orange-400">
+                    Book Now
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-2xl focus:outline-none text-white drop-shadow-md">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu"
+            class="hidden absolute top-full left-0 w-full bg-white text-gray-800 shadow-xl py-4 px-6 flex-col gap-4 border-t border-gray-100 md:hidden animate-fade-in-up">
+            <a href="#home" class="block py-2 border-b border-gray-100 hover:text-sunset-orange">Home</a>
+            <a href="#experiences" class="block py-2 border-b border-gray-100 hover:text-sunset-orange">Experiences</a>
+            <a href="#cabana" class="block py-2 border-b border-gray-100 hover:text-sunset-orange">Cabana</a>
+            <a href="#gallery" class="block py-2 border-b border-gray-100 hover:text-sunset-orange">Gallery</a>
+            <a href="#contact" class="block py-2 border-b border-gray-100 hover:text-sunset-orange">Contact</a>
+            <a href="#contact"
+                class="block w-full text-center bg-sunset-orange text-white py-3 rounded-lg font-bold mt-2">Book Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home"
+        class="relative h-screen min-h-[600px] flex items-center justify-center text-center px-4 overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <!-- Source: Local Asset -->
+            <img src="/assets/img/hero.jpg" alt="Sri Lankan Village Nature"
+                class="w-full h-full object-cover transform scale-105 transition-transform duration-[10s] hover:scale-100">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/60"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto text-white space-y-6">
+            <h1 class="font-heading text-4xl md:text-6xl lg:text-7xl font-bold leading-tight drop-shadow-lg"
+                data-aos="fade-down" data-aos-duration="1000">
+                Experience Authentic <br /> <span class="text-sunset-orange">Village Life</span> in Embilipitiya
+            </h1>
+            <p class="text-lg md:text-xl md:max-w-2xl mx-auto opacity-90 font-light drop-shadow-md" data-aos="fade-up"
+                data-aos-delay="200" data-aos-duration="1000">
+                Immerse yourself in breathtaking nature, live traditional cooking, and peaceful eco-cabanas. A sanctuary
+                for the soul.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 mt-8" data-aos="fade-up" data-aos-delay="400"
+                data-aos-duration="1000">
+                <a href="#experiences"
+                    class="bg-white/10 backdrop-blur-sm border-2 border-white hover:bg-white hover:text-earth-brown text-white px-8 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    Explore Experiences
+                </a>
+                <a href="#contact"
+                    class="bg-sunset-orange border-2 border-sunset-orange hover:bg-orange-600 hover:border-orange-600 text-white px-8 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105 shadow-xl hover:shadow-orange-500/50">
+                    Book Your Stay
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-white cursor-pointer z-10 opacity-80 hover:opacity-100 transition-opacity"
+            onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">
+            <i class="fas fa-chevron-down text-2xl drop-shadow-md"></i>
+        </div>
+    </section>
+
+    <!-- About / Intro Section -->
+    <section id="about" class="py-24 px-6 bg-off-white overflow-hidden">
+        <div class="max-w-4xl mx-auto text-center space-y-6" data-aos="fade-up" data-aos-duration="1000">
+            <span class="text-sunset-orange font-bold uppercase tracking-widest text-sm">Welcome to Paradise</span>
+            <h2 class="font-heading text-3xl md:text-5xl font-bold text-earth-brown">Discover Serenity in Nature</h2>
+            <div class="w-24 h-1 bg-sunset-orange mx-auto rounded-full"></div>
+            <p class="text-gray-600 leading-relaxed text-lg md:text-xl font-light">
+                Welcome to a hidden gem in Embilipitiya, where the rustling leaves and bird songs replace the noise of
+                the city.
+                Our eco-village offers a perfect blend of rustic charm and modern comfort. Whether you are here for the
+                breathtaking sightseeing, the authentic culinary journey, or simply to unwind in our cozy cabanas,
+                we promise an experience that feels like coming home to nature.
+            </p>
+        </div>
+    </section>
+
+    <!-- Our Experiences (Cards Section) -->
+    <section id="experiences" class="py-24 px-6 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-heading text-3xl md:text-5xl font-bold text-earth-brown mb-4">Our Experiences</h2>
+                <div class="w-24 h-1 bg-sunset-orange mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">From farm to table, and earth to sky. Engage with the
+                    local culture and environment.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1: Nature Sightseeing -->
+                <div class="group bg-off-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2"
+                    data-aos="fade-up" data-aos-delay="0">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="assets/img/sightseen.jpg" alt="Nature Sightseeing"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+                    </div>
+                    <div class="p-8">
+                        <div
+                            class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center mb-6 text-eco-green group-hover:bg-eco-green group-hover:text-white transition-colors duration-300">
+                            <i class="fas fa-binoculars text-2xl"></i>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-earth-brown mb-3">Nature Sightseeing</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Explore the lush landscapes of Embilipitiya. Walk through paddy fields, spot exotic birds by
+                            the lake, and breathe in the purest air. A photographer's paradise.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Live Traditional Cooking -->
+                <div class="group bg-off-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="/assets/img/cooking.jpg" alt="Traditional Cooking"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+                    </div>
+                    <div class="p-8">
+                        <div
+                            class="w-14 h-14 bg-orange-100 rounded-full flex items-center justify-center mb-6 text-sunset-orange group-hover:bg-sunset-orange group-hover:text-white transition-colors duration-300">
+                            <i class="fas fa-fire text-2xl"></i>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-earth-brown mb-3">Live Traditional Cooking</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Watch the magic happen at our open hearth. Learn the secrets of Sri Lankan spices and clay
+                            pot cooking. It's not just a meal; it's a culinary performance.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Authentic Dining -->
+                <div class="group bg-off-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="/assets/img/dining.jpg" alt="Authentic Dining"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+                    </div>
+                    <div class="p-8">
+                        <div
+                            class="w-14 h-14 bg-yellow-100 rounded-full flex items-center justify-center mb-6 text-yellow-700 group-hover:bg-yellow-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fas fa-utensils text-2xl"></i>
+                        </div>
+                        <h3 class="font-heading text-xl font-bold text-earth-brown mb-3">Authentic Dining</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Savor the flavors of freshly prepared village food. Rice and curry, coconut sambol, and lake
+                            fish, all served on lotus leaves or clay plates.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Cabana (Accommodation) -->
+    <section id="cabana" class="flex flex-col md:flex-row bg-earth-brown text-white overflow-hidden">
+        <div class="md:w-1/2 h-[500px] md:h-auto overflow-hidden relative group" data-aos="fade-right"
+            data-aos-duration="1000">
+            <img src="/assets/img/caba1.jpg" alt="Rustic Eco Cabana"
+                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent"></div>
+        </div>
+        <div class="md:w-1/2 p-10 md:p-24 flex flex-col justify-center bg-pattern" data-aos="fade-left"
+            data-aos-duration="1000">
+            <span class="text-sunset-orange font-bold uppercase tracking-widest text-sm mb-2">Rest & Recharge</span>
+            <h2 class="font-heading text-3xl md:text-5xl font-bold mb-6">The Eco Cabana</h2>
+            <div class="w-24 h-1 bg-sunset-orange mb-8 rounded-full"></div>
+            <p class="text-gray-200 text-lg leading-relaxed mb-8 font-light">
+                Our wooden cabana is designed to blend seamlessly with the environment. Built with sustainable materials
+                and positioned for maximum privacy and view.
+            </p>
+            <ul class="space-y-4 mb-10">
+                <li class="flex items-center gap-3">
+                    <span class="bg-sunset-orange/20 p-2 rounded-full text-sunset-orange"><i
+                            class="fas fa-check"></i></span>
+                    <span class="text-gray-100">Private balcony with lake/nature views</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="bg-sunset-orange/20 p-2 rounded-full text-sunset-orange"><i
+                            class="fas fa-check"></i></span>
+                    <span class="text-gray-100">Natural ventilation & eco-friendly cooling</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="bg-sunset-orange/20 p-2 rounded-full text-sunset-orange"><i
+                            class="fas fa-check"></i></span>
+                    <span class="text-gray-100">Attached modern bathroom with rustic design</span>
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="bg-sunset-orange/20 p-2 rounded-full text-sunset-orange"><i
+                            class="fas fa-check"></i></span>
+                    <span class="text-gray-100">Comfortable king-sized bed with mosquito net</span>
+                </li>
+            </ul>
+            <a href="#contact"
+                class="inline-block self-start border border-white hover:bg-white hover:text-earth-brown text-white px-8 py-3 rounded-full transition-all duration-300 font-semibold shadow-lg">
+                Check Availability
+            </a>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section id="gallery" class="py-24 px-6 bg-off-white overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="font-heading text-3xl md:text-5xl font-bold text-earth-brown">Gallery</h2>
+                <div class="w-24 h-1 bg-sunset-orange mx-auto rounded-full mt-4 mb-4"></div>
+                <p class="text-gray-600">Glimpses of village life.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 auto-rows-[250px]">
+                <!-- Item 1 (Large) -->
+                <div class="row-span-2 relative group overflow-hidden rounded-2xl cursor-pointer shadow-lg"
+                    data-aos="zoom-in" data-aos-delay="0">
+                    <img src="/assets/img/em1.jpg" alt="Sri Lanka Nature"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i
+                            class="fas fa-search-plus text-white text-3xl transform scale-50 group-hover:scale-100 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="relative group overflow-hidden rounded-2xl cursor-pointer shadow-lg" data-aos="zoom-in"
+                    data-aos-delay="100">
+                    <img src="assets/img/gallery1.jpg" alt="Sri Lankan Tea"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i
+                            class="fas fa-search-plus text-white text-3xl transform scale-50 group-hover:scale-100 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="relative group overflow-hidden rounded-2xl cursor-pointer shadow-lg" data-aos="zoom-in"
+                    data-aos-delay="200">
+                    <img src="assets/img/sewanagala.jpg" alt="Fresh Coconut"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i
+                            class="fas fa-search-plus text-white text-3xl transform scale-50 group-hover:scale-100 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                <!-- Item 4 (Tall) -->
+                <div class="row-span-2 relative group overflow-hidden rounded-2xl cursor-pointer shadow-lg"
+                    data-aos="zoom-in" data-aos-delay="100">
+                    <img src="/assets/img/em2.jpg" alt="Peacock Sri Lanka"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i
+                            class="fas fa-search-plus text-white text-3xl transform scale-50 group-hover:scale-100 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="relative group overflow-hidden rounded-2xl cursor-pointer shadow-lg" data-aos="zoom-in"
+                    data-aos-delay="0">
+                    <img src="assets/img/gallery2.jpg" alt="Sri Lankan Elephant"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i
+                            class="fas fa-search-plus text-white text-3xl transform scale-50 group-hover:scale-100 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                <!-- Item 6 -->
+                <div class="relative group overflow-hidden rounded-2xl cursor-pointer shadow-lg" data-aos="zoom-in"
+                    data-aos-delay="100">
+                    <img src="assets/img/gallery4.jpg" alt="Sri Lankan Sunset"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i
+                            class="fas fa-search-plus text-white text-3xl transform scale-50 group-hover:scale-100 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                <!-- Item 7 -->
+                <div class="relative group overflow-hidden rounded-2xl cursor-pointer shadow-lg" data-aos="zoom-in"
+                    data-aos-delay="200">
+                    <img src="assets/img/gallery 3.webp" alt="Sri Lankan Sunset"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i
+                            class="fas fa-search-plus text-white text-3xl transform scale-50 group-hover:scale-100 transition-transform duration-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="py-24 px-6 bg-white relative overflow-hidden">
+        <!-- Decorative bg element -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-80 h-80 bg-green-50 rounded-full blur-3xl opacity-50"
+            data-aos="fade-in" data-aos-duration="2000"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 bg-orange-50 rounded-full blur-3xl opacity-50"
+            data-aos="fade-in" data-aos-duration="2000" data-aos-delay="500">
+        </div>
+
+        <div
+            class="max-w-6xl mx-auto relative z-10 flex flex-col md:flex-row gap-0 md:gap-0 bg-white rounded-3xl shadow-2xl overflow-hidden">
+            <!-- Form Side -->
+            <div class="md:w-3/5 p-10 md:p-14" data-aos="fade-right">
+                <h2 class="font-heading text-3xl font-bold text-earth-brown mb-6">Plan Your Visit</h2>
+                <p class="text-gray-600 mb-8">Send us a message to book your stay or experiences. We'll get back to you
+                    shortly.</p>
+
+                <form class="space-y-6"
+                    onsubmit="event.preventDefault(); alert('Message sent! We will contact you soon.');">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex flex-col gap-2">
+                            <label class="text-xs font-bold text-gray-500 uppercase tracking-wide">Name</label>
+                            <input type="text"
+                                class="w-full border-b-2 border-gray-200 focus:border-sunset-orange py-2 outline-none transition-colors bg-transparent placeholder-gray-300"
+                                placeholder="John Doe" required>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-xs font-bold text-gray-500 uppercase tracking-wide">Email</label>
+                            <input type="email"
+                                class="w-full border-b-2 border-gray-200 focus:border-sunset-orange py-2 outline-none transition-colors bg-transparent placeholder-gray-300"
+                                placeholder="john@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex flex-col gap-2">
+                            <label class="text-xs font-bold text-gray-500 uppercase tracking-wide">WhatsApp
+                                Number</label>
+                            <input type="tel"
+                                class="w-full border-b-2 border-gray-200 focus:border-sunset-orange py-2 outline-none transition-colors bg-transparent placeholder-gray-300"
+                                placeholder="+94 7X XXX XXXX">
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-xs font-bold text-gray-500 uppercase tracking-wide">Preferred
+                                Date</label>
+                            <input type="date"
+                                class="w-full border-b-2 border-gray-200 focus:border-sunset-orange py-2 outline-none transition-colors bg-transparent text-gray-600">
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                        <label class="text-xs font-bold text-gray-500 uppercase tracking-wide">Message</label>
+                        <textarea
+                            class="w-full border-b-2 border-gray-200 focus:border-sunset-orange py-2 outline-none transition-colors bg-transparent placeholder-gray-300 resize-none h-24"
+                            placeholder="Tell us about your trip..."></textarea>
+                    </div>
+
+                    <div class="pt-4 flex flex-col sm:flex-row gap-4">
+                        <button type="submit"
+                            class="bg-earth-brown text-white py-3 px-8 rounded-full font-bold hover:bg-gray-800 transition-colors shadow-lg transform hover:scale-105 active:scale-95 duration-200">
+                            Send Enquiry
+                        </button>
+                        <a href="https://wa.me/94700000000" target="_blank"
+                            class="flex items-center justify-center gap-2 bg-whatsapp-green text-white py-3 px-8 rounded-full font-bold hover:bg-green-600 transition-colors shadow-lg transform hover:scale-105 active:scale-95 duration-200">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Contact Info Side -->
+            <div class="md:w-2/5 bg-earth-brown text-white p-10 md:p-14 flex flex-col justify-between relative overflow-hidden bg-opacity-95"
+                data-aos="fade-left">
+                <div class="relative z-10">
+                    <h3 class="font-heading text-2xl font-bold mb-6">Contact Info</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <i class="fas fa-map-marker-alt text-sunset-orange mt-1 text-xl"></i>
+                            <p class="opacity-90 leading-relaxed font-light">
+                                Embilipitiya Eco Village,<br>
+                                Near Chandrika Lake,<br>
+                                Embilipitiya, Sri Lanka.
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-phone-alt text-sunset-orange text-lg"></i>
+                            <p class="opacity-90 font-light">+94 77 123 4567</p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-envelope text-sunset-orange text-lg"></i>
+                            <p class="opacity-90 font-light">hello@embilipitiyaeco.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative z-10 mt-12">
+                    <h3 class="font-heading text-xl font-bold mb-4">Follow Us</h3>
+                    <div class="flex gap-4">
+                        <a href="#"
+                            class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-sunset-orange transition-colors"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-sunset-orange transition-colors"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-sunset-orange transition-colors"><i
+                                class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+
+                <!-- Background Pattern -->
+                <i
+                    class="fas fa-leaf absolute -bottom-10 -right-10 text-9xl text-white opacity-5 transform rotate-45"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-10 px-6 text-center text-sm border-t border-gray-800">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 Embilipitiya Eco Village. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-sunset-orange transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-sunset-orange transition-colors">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Library Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+        // Initialize AOS
+        AOS.init({
+            once: true, // Whether animation should happen only once - while scrolling down
+            offset: 100, // Offset (in px) from the original trigger point
+            duration: 800, // Duration of animation
+            easing: 'ease-out-cubic', // Easing function
+        });
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        const logoText = navbar.querySelector('a span'); // Selecting the span inside anchor
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const desktopLinks = navbar.querySelectorAll('.md\\:flex a');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                // Scrolled State
+                navbar.classList.remove('bg-transparent', 'py-6');
+                navbar.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
+
+                // Colors - Switch to dark text
+                navbar.classList.remove('text-white');
+                navbar.classList.add('text-earth-brown');
+
+                mobileBtn.classList.remove('text-white');
+                mobileBtn.classList.add('text-earth-brown');
+
+            } else {
+                // Top State
+                navbar.classList.add('bg-transparent', 'py-6', 'text-white');
+                navbar.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
+
+                navbar.classList.remove('text-earth-brown');
+
+                mobileBtn.classList.add('text-white');
+                mobileBtn.classList.remove('text-earth-brown');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        });
+
+        // Close mobile menu when clicking a link
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                menu.classList.remove('flex');
+            });
+        });
+
+    </script>
+</body>
+
+</html>
